@@ -1,5 +1,4 @@
 ```
-{
     "world": {
         "curr_room": "Start Room",
         "rooms": {
@@ -99,13 +98,5 @@
                 }
             }
         }
-    },
-    "inventory": {
-        "brown leaf": {
-            "name": "brown leaf",
-            "desc": "A brown leaf lies on the ground.",
-            "inspection": "It's small, brown, and dry."
-        }
     }
-}
 ```
